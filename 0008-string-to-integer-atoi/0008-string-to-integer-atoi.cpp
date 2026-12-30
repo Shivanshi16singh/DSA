@@ -1,32 +1,48 @@
-#include <bits/stdc++.h>
-using namespace std;
-
 class Solution {
 public:
     int myAtoi(string s) {
-        int n = s.size();
-        int i = 0;
-
-        while (i < n && s[i] == ' ') {
-            i++;
-        }
-
-        int sign = 1;
-        if (i < n && (s[i] == '-' || s[i] == '+')) {
-            sign = (s[i] == '-') ? -1 : 1;
-            i++;
-        }
-
-        int res = 0;
-        while (i < n && isdigit(static_cast<unsigned char>(s[i]))) {
-            int digit = s[i] - '0';
-            if (res > INT_MAX / 10 || (res == INT_MAX / 10 && digit > INT_MAX % 10)) {
-                return (sign == 1) ? INT_MAX : INT_MIN;
+       long long int num=0;
+       bool flag=false;
+       bool signSeen= false;
+       int sign=0;
+       for(int i=0; i<s.size(); i++){
+        if(s[i]==' ') {
+            if(flag==false) {
+                continue;
             }
-            res = res * 10 + digit;
-            i++;
+            else break;
         }
+        else if(s[i]=='-' && !flag && !signSeen) {
+            sign=1;
+            flag=true;
+            signSeen = true;
+        }
+        else if(s[i]=='+'&& !flag && !signSeen) {
+            flag=true;
+            sign=0;
+            signSeen = true;
+        }
+        else if (s[i] >= '0' && s[i] <= '9') {
+                int digit = s[i] - '0';
 
-        return sign * res;
+                // Overflow check
+                int limit = (sign == 1) ? 8 : 7;
+
+                if (num > INT_MAX / 10 ||
+                    (num == INT_MAX / 10 && digit > limit)) {
+
+                    return (sign == 1) ? INT_MIN : INT_MAX;
+                }
+
+                num = num * 10 + digit;
+                flag = true;
+            }else{
+            break;
+        }
+       }
+       if(sign==1){
+        num= 0-num;
+       }
+       return num;
     }
 };
