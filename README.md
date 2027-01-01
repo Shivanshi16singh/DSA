@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0031-next-permutation](https://github.com/Shivanshi16singh/DSA/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Shivanshi16singh/DSA/tree/master/0088-merge-sorted-array) |
+| [0152-maximum-product-subarray](https://github.com/Shivanshi16singh/DSA/tree/master/0152-maximum-product-subarray) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shivanshi16singh/DSA/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Two Pointers
 |  |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/Shivanshi16singh/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Shivanshi16singh/DSA/tree/master/0013-roman-to-integer) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0152-maximum-product-subarray](https://github.com/Shivanshi16singh/DSA/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
